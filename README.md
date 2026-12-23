@@ -154,6 +154,36 @@ The final Power BI report contains four interactive pages.
 
 ## Key Project Metrics
 
+## Key Business Insights
+
+### 1. Geographic Sales Performance
+- The United Kingdom was the dominant revenue-generating market, contributing approximately £17.41 million.
+- UK revenue represented approximately 85% of total project revenue.
+- Ireland, Netherlands, Germany and France were among the other leading markets.
+
+### 2. Product Performance
+- The product with StockCode `M` (Manual) generated approximately £339,226 in revenue.
+- `REGENCY CAKESTAND 3 TIER` was another leading product, generating approximately £330,590.
+- Product-level analysis helps identify high-revenue products and opportunities for inventory planning.
+
+### 3. Monthly Sales Trends
+- November 2011 was the highest-revenue month, generating approximately £1.50 million.
+- Monthly trend analysis helps identify seasonal patterns and changes in sales performance.
+
+### 4. Weekday Sales Performance
+- Thursday recorded the highest revenue among weekdays, at approximately £4.20 million.
+- Weekday analysis can support sales planning and operational resource allocation.
+
+### 5. Customer Analytics
+- The cleaned dataset contains 5,878 identifiable customers.
+- Customer segmentation and purchasing behaviour were analyzed using customer-level attributes.
+- Customer-level findings should be interpreted using records with available customer IDs, as some transactions have missing customer information.
+
+### Business Value
+
+These findings demonstrate how raw retail transaction data can be transformed into actionable insights for revenue monitoring, product performance evaluation, geographic analysis, customer understanding and business planning.
+
+
 | Metric | Result |
 |---|---:|
 | Raw Transactions | 1,067,371 |
