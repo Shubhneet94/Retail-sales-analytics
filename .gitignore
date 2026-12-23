@@ -1,0 +1,15 @@
+# Credentials and secrets
+.env
+*.pem
+*.key
+secrets.*
+credentials.*
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Power BI temporary files
+*.pbi/cache.abf
