@@ -45,6 +45,36 @@ Data preparation included duplicate handling, missing-value assessment, cancella
 
 ## Project Workflow & Architecture
 
+
+## Project Architecture
+
+```mermaid
+flowchart TD
+    A["UCI Online Retail II Dataset<br/>1,067,371 Raw Records"]
+    B["Alteryx Designer<br/>Data Cleaning & Transformation"]
+    C["Processed Dataset<br/>1,007,913 Clean Records"]
+    D["Snowflake Data Warehouse<br/>RAW → STAGING → ANALYTICS"]
+    E["Star Schema<br/>1 Fact Table + 5 Dimension Tables"]
+    F["SQL Analytics & Business Views"]
+    G["Microsoft Power BI<br/>Data Modeling & DAX"]
+    H["Executive Sales Overview"]
+    I["Customer Analytics"]
+    J["Sales Deep Dive"]
+    K["Product & Geographic Insights"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+    G --> H
+    G --> I
+    G --> J
+    G --> K
+```
+
+
 The project follows an end-to-end analytics workflow:
 
 1. **Data Ingestion:** Imported and combined the two source datasets using Alteryx.
