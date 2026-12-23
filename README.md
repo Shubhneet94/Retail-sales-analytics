@@ -102,23 +102,25 @@ The final Power BI report contains four interactive pages.
 - Country revenue distribution
 - Product performance details
 
-## Power BI Dashboard Preview
+
+## Power BI Dashboard Previews
 
 ### 1. Executive Sales Overview
 
-![Executive Sales Overview](1. Executive Sales Overview.png)
+![Executive Sales Overview](7_Screenshot/1.%20Executive%20Sales%20Overview.png)
 
 ### 2. Customer Analytics
 
-![Customer Analytics](2. Customer Analytics.png)
+![Customer Analytics](7_Screenshot/2.%20Customer%20Analytics.png)
 
 ### 3. Sales Deep Dive
 
-![Sales Deep Dive](3. Sales Deep Dive.png)
+![Sales Deep Dive](7_Screenshot/3.%20Sales%20Deep%20Dive.png)
 
 ### 4. Product & Geographic Insights
 
-![Product & Geographic Insights](4. Product & Geographic Insights.png)
+![Product & Geographic Insights](7_Screenshot/4.%20Product%20%26%20Geographic%20Insights.png)
+
 
 ## Key Project Metrics
 
