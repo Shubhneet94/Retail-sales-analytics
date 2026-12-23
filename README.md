@@ -1,74 +1,83 @@
 # Retail Sales Analytics
-### End-to-End Business Intelligence Project using Alteryx, Snowflake & Power BI
+### End-to-End Business Intelligence Project | Alteryx • Snowflake • Power BI
 
 ## Project Overview
 
-Retail Sales Analytics is an end-to-end data analytics project built using Alteryx, Snowflake and Microsoft Power BI.
+This project demonstrates an end-to-end retail data analytics solution, transforming over one million raw retail transaction records into a structured analytical data warehouse and interactive business intelligence dashboards.
 
-The project transforms raw retail transaction data into a structured analytical data warehouse and interactive business intelligence dashboards. It focuses on understanding sales performance, customer behaviour, product performance and geographic revenue distribution.
+Using Alteryx, Snowflake, SQL and Microsoft Power BI, the project explores sales performance, customer behaviour, product performance and geographic revenue distribution to generate meaningful business insights.
 
 ## Business Objectives
 
-- Analyze overall retail sales and revenue performance.
+- Analyze overall sales performance and revenue trends.
 - Identify top-performing products and countries.
-- Understand customer segmentation and purchasing behaviour.
-- Analyze monthly, quarterly and weekday sales trends.
-- Develop interactive dashboards to support business decision-making.
+- Understand customer purchasing behaviour and segmentation.
+- Evaluate monthly, quarterly and weekday sales patterns.
+- Build interactive dashboards to support data-driven business decisions.
 
 ## Technology Stack
 
-| Technology | Purpose |
+| Technology | Application |
 |---|---|
 | Alteryx Designer | Data ingestion, cleaning, transformation and validation |
-| Snowflake | Cloud data warehouse, SQL transformations and analytics |
+| Snowflake | Cloud data warehousing and analytical data modeling |
+| SQL | Data querying, transformations, aggregations and analytical views |
 | Microsoft Power BI | Data modeling, DAX measures and interactive dashboards |
-| SQL | Data querying, aggregation and analytical views |
-| GitHub | Project version control and portfolio publishing |
+| GitHub | Version control and project documentation |
 
 ## Dataset
 
-**Source:** UCI Online Retail II Dataset
+**Source:** [UCI Online Retail II Dataset](https://archive.ics.uci.edu/dataset/502/online+retail+ii)
 
-The dataset contains retail transactions from a UK-based online retailer across two periods:
+The dataset contains historical transactions from a UK-based online retailer across two periods:
 
 - 2009–2010
 - 2010–2011
 
-Original dataset size: 1,067,371 transaction records.
+| Description | Records |
+|---|---:|
+| Original raw transactions | 1,067,371 |
+| Cleaned transactions | 1,007,913 |
 
-Cleaned transaction dataset: 1,007,913 records.
+Data preparation included duplicate handling, missing-value assessment, cancellation identification, invalid-record handling and revenue calculation.
 
-## Project Architecture
+*Note: The full dataset is not included in this repository because of its size.*
+
+## Project Workflow & Architecture
+
+The project follows an end-to-end analytics workflow:
 
 1. **Data Ingestion:** Imported and combined the two source datasets using Alteryx.
-2. **Data Cleaning:** Handled duplicate transactions, missing values, cancellations and invalid records.
-3. **Data Transformation:** Created analytical fields, including revenue, sales year, month, quarter and weekday.
-4. **Data Warehousing:** Loaded processed data into Snowflake using RAW, STAGING and ANALYTICS schemas.
-5. **Data Modeling:** Developed a star schema with a central fact table and supporting dimension tables.
-6. **Business Intelligence:** Connected Snowflake to Power BI and created interactive dashboards.
+2. **Data Cleaning:** Identified and handled duplicates, missing values, cancellations and invalid records.
+3. **Data Transformation:** Created calculated fields including revenue, sales year, month, quarter and weekday.
+4. **Data Warehousing:** Loaded the processed data into Snowflake using RAW, STAGING and ANALYTICS schemas.
+5. **Data Modeling:** Designed a star schema with a central fact table and five dimension tables.
+6. **Business Intelligence:** Connected Snowflake to Power BI and developed four interactive dashboard pages.
 
 ## Snowflake Data Model
 
-The analytical model includes:
+The analytical model consists of:
 
 **Fact Table**
-- FACT_SALES_POWERBI
+- `FACT_SALES_POWERBI`
 
 **Dimension Tables**
-- DIM_DATE
-- DIM_COUNTRY
-- DIM_CUSTOMER
-- DIM_PRODUCT
-- DIM_WEEKDAY
+- `DIM_DATE`
+- `DIM_COUNTRY`
+- `DIM_CUSTOMER`
+- `DIM_PRODUCT`
+- `DIM_WEEKDAY`
 
-## Power BI Dashboards
+The star schema supports analytical reporting across time, geography, customers, products and weekdays.
 
-The final report contains four interactive dashboard pages.
+## Power BI Dashboard
+
+The final Power BI report contains four interactive pages.
 
 ### 1. Executive Sales Overview
 - Revenue and order KPIs
 - Monthly revenue trends
-- Country-wise revenue
+- Country-wise revenue performance
 - Top-performing products
 - Customer segmentation
 
@@ -106,35 +115,56 @@ The final report contains four interactive dashboard pages.
 | Total Revenue | £20.48 Million |
 | Total Quantity Sold | 11.21 Million |
 
+*Metrics are based on the completed project analysis.*
+
 ## Repository Structure
 
 ```text
-retail-sales-analytics/
+Retail-sales-analytics/
 │
-├── 2_alteryx/
-├── 3_snowflake_sql/
-├── 5_powerbi/
-├── 7_screenshots/
-├── README.md
-└── .gitignore
+├── 2_Alteryx/
+│
+├── 3_Snowflake_Sql/
+│   └── SQL_Scripts/
+│
+├── 5_Power_BI/
+│
+├── 7_Screenshot/
+│
+├── .gitignore
+└── README.md
 ```
 
 ## Project Outcomes
 
-- Developed a complete retail data preparation workflow.
+- Developed an end-to-end retail data preparation and ETL workflow using Alteryx.
+- Processed and validated more than one million transaction records.
 - Built a cloud-based analytical data warehouse in Snowflake.
-- Designed a star schema for business intelligence reporting.
-- Created an interactive four-page Power BI dashboard.
-- Developed business-focused KPIs and analytical insights.
+- Designed a star schema with one fact table and five dimension tables.
+- Created analytical SQL queries and business-focused views.
+- Developed a four-page interactive Power BI dashboard.
+- Analyzed sales, customer, product and geographic performance.
+
+## Skills Demonstrated
+
+**Data Preparation:** Data cleaning, ETL, data profiling, validation and transformation.
+
+**Data Warehousing:** Snowflake, schemas, fact and dimension tables, star schema modeling.
+
+**SQL:** Joins, aggregations, analytical queries, views and data validation.
+
+**Business Intelligence:** Power BI, data modeling, DAX measures, KPI development, interactive dashboards and business analysis.
+
+**Portfolio Management:** Git, GitHub and technical documentation.
 
 ## Author
 
 **Shubhneet Tiwari**
 
-Retail Sales Analytics | Data Analytics Portfolio Project
+Data Analytics Portfolio Project
 
-**Tools:** Alteryx | Snowflake | SQL | Microsoft Power BI
+Technologies: Alteryx | Snowflake | SQL | Microsoft Power BI
 
 ---
 
-*This project was developed for data analytics learning, practical application and portfolio demonstration.*
+This project was developed as a practical demonstration of end-to-end data analytics, business intelligence and data-driven decision-making.
