@@ -111,11 +111,10 @@ The final report contains four interactive dashboard pages.
 ```text
 retail-sales-analytics/
 │
-├── alteryx/
-├── snowflake_sql/
-├── powerbi/
-├── screenshots/
-├── docs/
+├── 2_alteryx/
+├── 3_snowflake_sql/
+├── 5_powerbi/
+├── 7_screenshots/
 ├── README.md
 └── .gitignore
 ```
